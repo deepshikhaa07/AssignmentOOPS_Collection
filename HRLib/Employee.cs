@@ -40,7 +40,7 @@ namespace HRLib
             
             this.name = name;
             this.address = address;
-        sbyte}
+        }
 
         public abstract double CalculateSalary();
 

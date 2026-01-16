@@ -7,6 +7,7 @@ namespace HRApp
         {
             try
             {
+                Console.WriteLine("Github connected");
                 ConfirmEmployee ce1 = new ConfirmEmployee("Deep", "Nagpur", 1235, "Intern");
                 Console.WriteLine(ce1);
                 Console.WriteLine("Salary: " + ce1.CalculateSalary());
